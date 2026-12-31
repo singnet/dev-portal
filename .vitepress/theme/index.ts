@@ -6,6 +6,7 @@ import Footer from "../../components/Footer/Footer.vue";
 import SpriteIcon from "../../components/Common/SpriteIcon.vue";
 import ImageViewer from "../../components/Common/ImageViewer.vue";
 import FeedBackForm from "../../components/Common/FeedBackForm.vue";
+import BridgeNotice from "../../components/Common/BridgeNotice.vue";
 import AccordionItem from "../../components/Common/AccordionItem.vue";
 import NavigationControl from "../../components/NavigationControl/NavigationControl.vue";
 import type { Theme } from "vitepress";
@@ -24,6 +25,7 @@ export default {
                 "layout-bottom": () => h(Footer),
                 "sidebar-nav-before": () => h(NavigationControl),
                 "layout-top": () => h(FeedBackForm),
+                "doc-before": () => h(BridgeNotice),
             }
         );
     },
