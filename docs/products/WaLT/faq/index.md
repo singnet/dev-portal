@@ -56,7 +56,7 @@
 
 <AccordionItem :id="7">
     <template #title>
-        <strong>7. Why can I only add one Nami/ Eternl/Gero/Flint wallet?</strong>
+        <strong>7. Why can I only add one Eternl or Gero wallet?</strong>
     </template>
     <template #description>
         You can add as many wallets of each type as you want. Within one extension (e. g. Eternl) you can create several wallets. To add multiple wallets by using single extension to a collection, you must switch the active wallet in the extension before adding.
