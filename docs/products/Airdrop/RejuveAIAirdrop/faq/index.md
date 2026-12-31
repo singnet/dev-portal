@@ -134,7 +134,7 @@
         <p>If you held <strong>AGIX in Trust Wallet</strong>, you must <strong>import your wallet into a supported one</strong>:</p>
         <ul>
             <li><strong>For AGIX on Ethereum</strong> → Import into <strong>MetaMask</strong> using your <strong>mnemonic phrase or private key</strong>.</li>
-            <li><strong>For AGIX on Cardano</strong> → Import into <strong>Lace, Eternl, Gero, or Yoroi</strong>.</li>
+            <li><strong>For AGIX on Cardano</strong> → Import into <strong>Lace, Eternl, or Gero</strong>.</li>
         </ul>
         <p>After importing, you can proceed with registration.</p>
     </template>
