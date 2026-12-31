@@ -43,14 +43,6 @@ export default [
                 text: "Bridge Ethereum-Cardano",
                 link: "https://bridge.singularitynet.io/",
             },
-            {
-                text: "Bridge Ethereum-Binance",
-                link: "https://bsc-bridge.singularitynet.io/",
-            },
-            {
-                text: "Bridge Cardano AGIX-ASI",
-                link: "https://asi-migration.singularitynet.io/",
-            },
         ],
     },
     {
