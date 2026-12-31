@@ -23,7 +23,7 @@
 
    - If you held **AGIX tokens on Cardano**, you can verify eligibility directly using your **Cardano wallet**, without needing to connect an Ethereum wallet.  
 3. **Link your Cardano wallet:**
-   - Once eligibility is confirmed, link your **Cardano wallet** (e.g., **Eternl, Lace, Gero, Flint, Yoroi**) to enable claiming. 
+   - Once eligibility is confirmed, link your **Cardano wallet** (e.g., **Eternl, Lace, Gero**) to enable claiming. 
 
 <ImageViewer src="/assets/images/products/Airdrop/choosing-gero-wallet.webp" alt="Choosing gero wallet"/>
  
